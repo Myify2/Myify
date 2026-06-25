@@ -1,0 +1,5 @@
+{
+  "name": "Myify",
+  "description": "A dark-themed, glassmorphic music player app featuring playlists, a mini-player, profile management, and local playback simulation.",
+  "requestFramePermissions": []
+}
