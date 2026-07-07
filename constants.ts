@@ -11,7 +11,7 @@ const adminTrack = (t: Partial<Track>): Track => ({
 } as Track);
 
 export const ALL_TRACKS: Track[] = [
-  { title: "Aaj Din Chadheya", artist: "Rahat Fateh Ali Khan", src: "songs/kyu.mp3", cover: "images/Aaj_Din_Chadheya.jpg", likes: 1245 },
+  { title: "Aaj Din Chadheya", artist: "Rahat Fateh Ali Khan", src: "songs/AajDinChadheya.mp3", cover: "images/Aaj_Din_Chadheya.jpg", likes: 1245 },
   { title: "Humsafar", artist: "Akhil Sachdeva", src: "songs/Humsafar.mp3", cover: "images/Humsafar.jpg", likes: 987 },
   { title: "Har Pal Meri Yaad", artist: "Rahul Jain", src: "songs/HarPalMeriYaad.mp3", cover: "images/Har_Pal_Meri_Yaad.jpg", likes: 1530 },
   { title: "Saiyaara", artist: "Ahaan Panday & Aneet Padda", src: "songs/Saiyaara.mp3", cover: "images/Saiyaara.jpg", likes: 721 },
@@ -95,5 +95,5 @@ export const RECENT_TRACKS = [
   { song: 'Song C', artist: 'Artist 3' }
 ];
 
-export const INSTAGRAM_LINK = "https://www.instagram.com/sumi.t_t?igsh=MXZ1ajJzNDJpeXR4Zg==";
-export const DEV_INSTAGRAM_HANDLE = "sumi.t_t";
+export const INSTAGRAM_LINK = (window as any).MYIFY_CONFIG?.INSTAGRAM_LINK || "https://www.instagram.com/sumit_thakur0o?igsh=NHlzbXFxa3J0dzA1";
+export const DEV_INSTAGRAM_HANDLE = (window as any).MYIFY_CONFIG?.DEV_INSTAGRAM_HANDLE || "sumit";

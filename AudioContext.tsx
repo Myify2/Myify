@@ -368,12 +368,13 @@ export const AudioProvider = ({ children }: React.PropsWithChildren) => {
     }}>
       <audio
         ref={audioRef}
-        src={audioSrc} 
+        src={audioSrc || undefined} 
         onTimeUpdate={onTimeUpdate}
         onLoadedMetadata={onLoadedMetadata}
         onEnded={onEnded}
-        onError={() => {
-            console.error("Audio Playback Error");
+        onError={(e) => {
+            if (!audioSrc) return; // Ignore initial empty source load events
+            console.warn("Audio failed to load or play:", audioSrc, e);
             if (audioSrc.startsWith('blob:')) {
                 alert("Playback failed. The uploaded file format might not be supported by your browser.");
             }
