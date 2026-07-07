@@ -39,7 +39,7 @@ const Layout = ({ children }: React.PropsWithChildren) => {
   const isCallScreen = location.pathname.startsWith('/call/');
   
   const shouldHideNav = isAuthPage || isBigPlayerOpen || isChatScreen || isCallScreen;
-  const shouldHideTopBar = isCallScreen;
+  const shouldHideTopBar = isCallScreen || isChatScreen;
 
   return (
     <div className="min-h-screen bg-[#0f0f11] text-white font-sans selection:bg-[#1DB954] selection:text-black overflow-hidden">

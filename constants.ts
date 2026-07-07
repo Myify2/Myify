@@ -11,7 +11,7 @@ const adminTrack = (t: Partial<Track>): Track => ({
 } as Track);
 
 export const ALL_TRACKS: Track[] = [
-  { title: "Aaj Din Chadheya", artist: "Rahat Fateh Ali Khan", src: "songs/AajDinChadheya.mp3", cover: "images/Aaj_Din_Chadheya.jpg", likes: 1245 },
+  { title: "Aaj Din Chadheya", artist: "Rahat Fateh Ali Khan", src: "songs/kyu.mp3", cover: "images/Aaj_Din_Chadheya.jpg", likes: 1245 },
   { title: "Humsafar", artist: "Akhil Sachdeva", src: "songs/Humsafar.mp3", cover: "images/Humsafar.jpg", likes: 987 },
   { title: "Har Pal Meri Yaad", artist: "Rahul Jain", src: "songs/HarPalMeriYaad.mp3", cover: "images/Har_Pal_Meri_Yaad.jpg", likes: 1530 },
   { title: "Saiyaara", artist: "Ahaan Panday & Aneet Padda", src: "songs/Saiyaara.mp3", cover: "images/Saiyaara.jpg", likes: 721 },
@@ -70,14 +70,14 @@ export const PLAYLISTS: Playlist[] = [
     id: 'tophits',
     name: 'Top Hits',
     desc: 'Playlist • Various',
-    cover: 'images/Top_Hits.jpeg',
+    cover: 'images/Top_Hits.jpg',
     tracks: ALL_TRACKS.slice(25, 35)
   },
   {
     id: 'workout',
     name: 'Workout',
     desc: 'Playlist • Energetic',
-    cover: 'images/Workout.jpeg',
+    cover: 'images/Workout.jpg',
     tracks: ALL_TRACKS.slice(15, 25)
   },
   {

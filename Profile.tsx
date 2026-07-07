@@ -27,6 +27,12 @@ const Profile = () => {
   const viewingEmail = isOwner ? user?.email : email;
 
   useEffect(() => {
+    if (!user && isOwner) {
+      navigate('/login');
+    }
+  }, [user, isOwner, navigate]);
+
+  useEffect(() => {
     if (isOwner) {
         setProfileUser(user);
         setEditName(user?.username || "");
@@ -35,10 +41,9 @@ const Profile = () => {
         const found = getUserByEmail(viewingEmail);
         setProfileUser(found || null);
     }
-  }, [user, email, viewingEmail, getUserByEmail]); 
+  }, [user, email, viewingEmail, getUserByEmail, isOwner]); 
 
   if (!user && isOwner) {
-    navigate('/login');
     return null;
   }
 
@@ -366,9 +371,9 @@ const Profile = () => {
                         <p className="text-sm font-semibold">No posts yet</p>
                     </div>
                 ) : (
-                    mySongs.map((track) => (
+                    mySongs.map((track, idx) => (
                         <div 
-                          key={track.id} 
+                          key={track.id || `track-${idx}`} 
                           onClick={() => playTrack(track)}
                           className="relative aspect-square bg-white/5 group cursor-pointer overflow-hidden rounded-xl border border-white/5 hover:border-white/20 transition-all"
                         >

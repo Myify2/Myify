@@ -6,13 +6,14 @@ import { getDatabase } from 'firebase/database';
 
 // Updated Config provided by user
 const firebaseConfig = {
-  apiKey: "AIzaSyAP9SZn89lg1TdR_r1w4hUaTedbPwLj7xM",
-  authDomain: "myify-2dc97.firebaseapp.com",
-  databaseURL: "https://myify-2dc97-default-rtdb.firebaseio.com",
-  projectId: "myify-2dc97",
-  storageBucket: "myify-2dc97.firebasestorage.app",
-  messagingSenderId: "968538154946",
-  appId: "1:968538154946:web:9526bf2251e48aa41ad85b"
+  apiKey: "AIzaSyDASaBymBIIfqfxFvaPuaP5q92AQ4zigRs",
+  authDomain: "myify-14564.firebaseapp.com",
+  databaseURL: "https://myify-14564-default-rtdb.firebaseio.com",
+  projectId: "myify-14564",
+  storageBucket: "myify-14564.firebasestorage.app",
+  messagingSenderId: "365565743304",
+  appId: "1:365565743304:web:edeecdb642d424123315fd",
+  measurementId: "G-WLV2DWDSZN"
 };
 
 // Initialize Firebase SDK
